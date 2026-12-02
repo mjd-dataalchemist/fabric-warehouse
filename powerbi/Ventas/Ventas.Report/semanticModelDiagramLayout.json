@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0.11666666716337204
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 290,
+            "y": 0
+          },
+          "nodeIndex": "DimCustomer",
+          "nodeLineageTag": "e1fee767-5d27-4752-a9e4-b8d7e092d90e",
+          "size": {
+            "height": 315,
+            "width": 244
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "DimDate",
+          "nodeLineageTag": "639313a2-20e9-45bc-8f8f-1f61d168c56c",
+          "size": {
+            "height": 374,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 568,
+            "y": 0
+          },
+          "nodeIndex": "DimProduct",
+          "nodeLineageTag": "67aac9e5-1712-42ff-aac9-5e6c586fcd76",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 861,
+            "y": 0
+          },
+          "nodeIndex": "DimSalesperson",
+          "nodeLineageTag": "e497b493-1145-4c59-a268-ff51e9a7bbb7",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 420,
+            "y": 390
+          },
+          "nodeIndex": "FactSales",
+          "nodeLineageTag": "caf8e843-8bb3-437f-abef-dcbf45b6c334",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}
